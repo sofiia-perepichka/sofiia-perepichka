@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi there, I'm Sofiia Perepichka 👋
+### I'm a Full Stack JS Developer! 
+- 🌱 I’m currently learning how to build reliable LLM-powered applications
+- 🎯 I’m working on improving my skills in full-stack development
+- ⚡ Fun fact: I try to read at least one book every week
 
-<!--
-**sofiia-perepichka/sofiia-perepichka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tech Stack:
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- TypeScript, JavaScript
+- Node.js, Express, NestJS, TypeORM, Jest
+- MySQL, PostgreSQL, Supabase
+- React, Next.js, React Query, React Native, Apollo GraphQL
+- Bootstrap, Material UI, TailWind, CSS, ShadCN
+- Docker, Git, GitHub Workflows
+- OpenAI, Gemini, LangChain, LangSmith
